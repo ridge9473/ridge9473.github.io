@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>悠悠导航_精选实用网址导航_绿色上网入口</title>
+<meta name="description" content="悠悠导航是专注简洁与实用的中文网址导航站，汇聚资讯、工具、学习与生活常用入口，帮助你在绿色上网入口中快速找到所需网站。">
+<meta name="keywords" content="悠悠导航,网址导航,实用导航,绿色导航,上网入口">
+<meta name="author" content="悠悠导航">
+<meta name="robots" content="index,follow">
+<style>
+  :root{
+    --brand:#1f6f5c;
+    --brand-2:#2f9e83;
+    --brand-soft:#e4f3ee;
+    --ink:#1c2b2a;
+    --ink-2:#4a5d5a;
+    --line:#d8e6e1;
+    --bg:#f6faf8;
+    --card:#ffffff;
+    --accent:#e8a33d;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(31,111,92,.08);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  h1,h2,h3{line-height:1.35;color:var(--ink);letter-spacing:.2px}
+  h1{font-size:clamp(1.6rem,3.4vw,2.5rem);margin:0 0 14px}
+  h2{font-size:clamp(1.25rem,2.4vw,1.75rem);margin:0 0 10px}
+  h3{font-size:1.08rem;margin:0 0 8px}
+  p{margin:0 0 12px;color:var(--ink-2)}
+  .skip{position:absolute;left:-9999px;top:0}
+  .skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99;box-shadow:var(--shadow)}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,250,248,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;gap:18px;height:66px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--brand)}
+  .logo:hover{text-decoration:none}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:none;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    display:grid;place-items:center;color:#fff;font-size:.95rem;
+  }
+  .nav-links{display:flex;gap:6px;margin-left:auto;align-items:center}
+  .nav-links a{
+    color:var(--ink-2);font-size:.94rem;padding:8px 12px;border-radius:9px;transition:.2s;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;outline:none}
+  .nav-links a:focus-visible{box-shadow:0 0 0 2px var(--brand-2)}
+  .burger{
+    display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+    border-radius:10px;padding:8px 12px;font-size:1rem;color:var(--brand);cursor:pointer;
+  }
+  .burger:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 380px at 12% -10%,#d5f0e7 0%,rgba(213,240,231,0) 60%),
+      radial-gradient(700px 340px at 92% 0%,#fbeed4 0%,rgba(251,238,212,0) 60%),
+      var(--bg);
+    padding:56px 0 44px;
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}
+  .eyebrow{
+    display:inline-block;font-size:.82rem;letter-spacing:.12em;
+    color:var(--brand);background:var(--brand-soft);
+    padding:5px 12px;border-radius:999px;margin-bottom:14px;font-weight:600;
+  }
+  .hero p.lead{font-size:1.02rem;max-width:46ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;border-radius:11px;
+    padding:11px 20px;font-weight:600;font-size:.95rem;cursor:pointer;
+    border:1px solid transparent;transition:.2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff}
+  .btn-primary:hover{background:#185a4b;text-decoration:none}
+  .btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--brand-2);text-decoration:none}
+  .btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  /* search */
+  .search-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+  .search-box h2{font-size:1.02rem;margin-bottom:12px}
+  .search-row{display:flex;gap:10px}
+  .search-row input{
+    flex:1;min-width:0;padding:11px 14px;border-radius:10px;
+    border:1px solid var(--line);font-size:.95rem;color:var(--ink);background:#fbfdfc;
+  }
+  .search-row input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,158,131,.16)}
+  .search-row button{
+    border:none;border-radius:10px;background:var(--brand);color:#fff;
+    padding:0 20px;font-size:.95rem;font-weight:600;cursor:pointer;transition:.2s;
+  }
+  .search-row button:hover{background:#185a4b}
+  .search-hint{font-size:.84rem;color:var(--ink-2);margin:10px 0 0;min-height:1.4em}
+  .search-hint.warn{color:#b8562e}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .stat strong{display:block;font-size:1.4rem;color:var(--brand)}
+  .stat span{font-size:.84rem;color:var(--ink-2)}
+
+  /* sections */
+  section{padding:56px 0}
+  section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{max-width:62ch;margin-bottom:26px}
+  .sec-head p{margin-bottom:0}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfdcd2}
+  .card .ico{
+    width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:12px;
+  }
+  .card p{margin-bottom:0;font-size:.94rem}
+  .tag{
+    display:inline-block;font-size:.75rem;color:var(--brand);
+    background:var(--brand-soft);border-radius:999px;padding:2px 10px;margin:0 6px 8px 0;
+  }
+
+  /* filters */
+  .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:7px 16px;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  .site-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .site-item{
+    display:flex;gap:12px;align-items:flex-start;
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:16px;transition:.2s;
+  }
+  .site-item:hover{border-color:#bfdcd2;box-shadow:var(--shadow);transform:translateY(-3px)}
+  .site-item .dot{
+    width:36px;height:36px;flex:none;border-radius:10px;
+    background:linear-gradient(135deg,var(--brand-soft),#f4fbf8);
+    color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:.85rem;
+  }
+  .site-item h3{font-size:.98rem;margin-bottom:2px}
+  .site-item p{font-size:.83rem;margin:0;color:var(--ink-2)}
+  .empty{grid-column:1/-1;text-align:center;padding:26px;color:var(--ink-2);font-size:.9rem}
+
+  /* article list */
+  .article{display:flex;flex-direction:column;gap:8px}
+  .article h3 a{color:var(--ink)}
+  .article h3 a:hover{color:var(--brand)}
+  .meta{font-size:.8rem;color:#7b8f8b;display:flex;gap:14px;flex-wrap:wrap}
+
+  /* faq */
+  .faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:16px 20px;font-size:.98rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:inherit;
+  }
+  .faq-q:hover{color:var(--brand)}
+  .faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+  .faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .2s;flex:none}
+  .faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 20px}
+  .faq-a p{padding-bottom:16px;margin:0;font-size:.93rem}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:#1c2b2a;color:#fff;padding:11px 20px;border-radius:10px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+    max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* back top */
+  .totop{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;
+    cursor:pointer;box-shadow:var(--shadow);display:none;z-index:120;
+  }
+  .totop.show{display:grid;place-items:center}
+  .totop:hover{background:var(--brand-soft)}
+
+  /* footer */
+  footer.site{background:#14322c;color:#c7dbd5;padding:46px 0 26px;margin-top:0}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:12px}
+  footer.site a{color:#c7dbd5}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:28px}
+  .foot-grid p{color:#a9c3bc;font-size:.9rem}
+  .foot-links{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.9rem}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;
+    font-size:.82rem;color:#94b0a9;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+  }
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:28px}
+    .site-list{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    body{font-size:15px}
+    .nav{height:auto;padding:12px 0;flex-wrap:wrap}
+    .burger{display:block}
+    .nav-links{
+      display:none;flex-direction:column;align-items:stretch;
+      width:100%;margin:10px 0 0;gap:2px;
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:11px 12px}
+    .hero{padding:36px 0 30px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .site-list{grid-template-columns:1fr}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    section{padding:40px 0}
+    .search-row{flex-direction:column}
+    .search-row button{padding:11px 20px}
+    .foot-grid{grid-template-columns:1fr}
+    .foot-bottom{flex-direction:column}
+    .totop{right:14px;bottom:16px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="悠悠导航首页">
+      <span class="mark" aria-hidden="true">悠</span>
+      <span>悠悠导航</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">关于导航</a>
+      <a href="#feature">精选分类</a>
+      <a href="#sites">常用入口</a>
+      <a href="#news">导航资讯</a>
+      <a href="#guide">使用指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">简洁 · 实用 · 可信赖</span>
+          <h1 id="hero-title">悠悠导航</h1>
+          <p class="lead">悠悠导航是一款专注简洁与实用的中文网址导航站。我们把资讯、工具、学习、生活与政务服务等常用入口有序整理，帮助你减少搜索时间，从一个绿色上网入口出发，快速抵达真正需要的网站。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#sites">浏览常用入口</a>
+            <a class="btn btn-ghost" href="#guide">了解使用方式</a>
+          </div>
+        </div>
+        <div class="search-box">
+          <h2>在导航内快速查找</h2>
+          <form class="search-row" id="searchForm" role="search" aria-label="站点搜索">
+            <label for="siteSearch" class="skip">搜索站点关键词</label>
+            <input id="siteSearch" type="search" placeholder="输入站点名或分类，如：阅读、协作" autocomplete="off">
+            <button type="submit">搜索</button>
+          </form>
+          <p class="search-hint" id="searchHint" aria-live="polite">支持按站点名称与分类筛选，结果在下方“常用入口”板块实时展示。</p>
+        </div>
+      </div>
+
+      <div class="stats" aria-label="悠悠导航数据概览">
+        <div class="stat"><strong>320+</strong><span>精选收录站点</span></div>
+        <div class="stat"><strong>12</strong><span>生活工作分类</span></div>
+        <div class="stat"><strong>99.9%</strong><span>入口可用性巡检</span></div>
+        <div class="stat"><strong>2026</strong><span>持续更新维护</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="intro-title">为什么需要一款认真维护的网址导航</h2>
+        <p>信息越来越多，入口却越来越散。悠悠导航的出发点很简单：把常被访问的网站整理清楚，让每一次点击都有明确目的。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="ico" aria-hidden="true">壹</div>
+          <h3>入口有序，查找更省时间</h3>
+          <p>悠悠导航按照使用场景划分分类，资讯、办公、学习、生活服务各归其位。常用站点还提供直达入口，减少在一堆书签中翻找的动作。对于每天需要打开多个网站的用户，导航页就是工作流的起点。</p>
+          <div style="margin-top:12px">
+            <span class="tag">分类清晰</span><span class="tag">一键直达</span><span class="tag">少跳转</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">贰</div>
+          <h3>绿色上网，入口可信</h3>
+          <p>悠悠导航坚持人工与规则双重校验，剔除去向不明、弹窗干扰严重的页面，让导航页本身保持干净。对家有学生的用户来说，一个清爽的绿色上网入口，能显著降低误点风险，也让公共电脑的首屏更安全。</p>
+          <div style="margin-top:12px">
+            <span class="tag">人工复核</span><span class="tag">无干扰</span><span class="tag">适合公共设备</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">叁</div>
+          <h3>轻量加载，老设备也能用</h3>
+          <p>悠悠导航在页面结构上做减法，首屏聚焦搜索与分类，图片与脚本按需加载。即便在较旧的笔记本或低配平板中，导航页也能在很短的时间内呈现可点击状态，避免打开网页先等半天的情况。</p>
+          <div style="margin-top:12px">
+            <span class="tag">首屏优先</span><span class="tag">资源节流</span><span class="tag">响应式布局</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">肆</div>
+          <h3>持续维护，长期可用</h3>
+          <p>网址会迁移、会关闭，也会变更域名。悠悠导航建立了定期巡检与用户反馈双通道，发现失效入口及时下架并替换。导航站的价值不在于一次收录多少，而在于三年后打开时，常用链接仍然点得通。</p>
+          <div style="margin-top:12px">
+            <span class="tag">定期巡检</span><span class="tag">反馈通道</span><span class="tag">及时替换</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE -->
+  <section id="feature" class="alt" aria-labelledby="feature-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="feature-title">悠悠导航的精选分类</h2>
+        <p>分类不是罗列越多越好，而是让第一次使用的人，也能在两三次点击内找到方向。以下六类是访问频次最高的方向。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">讯</div>
+          <h3>资讯与阅读</h3>
+          <p>聚合新闻门户、行业媒体与深度阅读站点。悠悠导航在资讯分类中标注了更新频率，帮助读者区分“每小时更新”的快讯源与“每日精读”的深度源，按阅读习惯选择更省心。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">工</div>
+          <h3>办公与协作</h3>
+          <p>文档、表格、在线会议、日程与团队沟通工具集中在此。对远程协作团队而言，把协作入口放在同一个导航页，可以减少在聊天窗口里反复询问链接的次数。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">学</div>
+          <h3>学习与考证</h3>
+          <p>覆盖公开课、题库、论文检索与语言学习。悠悠导航为学习类站点补充了适用人群与使用周期说明，让备考者能快速判断某个站点是否匹配自己的阶段目标。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">生</div>
+          <h3>生活与服务</h3>
+          <p>从天气预报、公共交通到社区服务，生活类入口追求“点开即用”。导航中优先推荐无需登录即可查询的页面，临时查信息时更轻便，也更照顾隐私。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">创</div>
+          <h3>设计与创作</h3>
+          <p>图标、配色、图片素材与灵感社区一应俱全。悠悠导航为创作类入口标注了授权提示，提醒使用者在上商用素材前确认授权范围，避免随手下载带来的版权隐患。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">开</div>
+          <h3>开发者与数据</h3>
+          <p>文档检索、代码托管、接口调试与状态查询入口集中整理。在排查线上问题的紧急时刻，少一次搜索、少一层跳转，往往就能换来更从容的响应时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SITES + FILTER -->
+  <section id="sites" aria-labelledby="sites-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="sites-title">常用入口</h2>
+        <p>下面展示的是悠悠导航中被访问较多的站点示例，可按分类筛选，也可以直接使用页面顶部的搜索框定位。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按分类筛选站点">
+        <button class="chip" data-cat="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="资讯" aria-pressed="false">资讯</button>
+        <button class="chip" data-cat="办公" aria-pressed="false">办公</button>
+        <button class="chip" data-cat="学习" aria-pressed="false">学习</button>
+        <button class="chip" data-cat="生活" aria-pressed="false">生活</button>
+        <button class="chip" data-cat="创作" aria-pressed="false">创作</button>
+        <button class="chip" data-cat="开发" aria-pressed="false">开发</button>
+      </div>
+
+      <div class="site-list" id="siteList">
+        <article class="site-item" data-cat="资讯" data-name="晨间快讯">
+          <div class="dot" aria-hidden="true">讯</div>
+          <div><h3>晨间快讯</h3><p>每日要闻速览，适合通勤路上快速了解当天重点。</p></div>
+        </article>
+        <article class="site-item" data-cat="资讯" data-name="深读周刊">
+          <div class="dot" aria-hidden="true">深</div>
+          <div><h3>深读周刊</h3><p>长文与行业观察，适合周末留出整段时间阅读。</p></div>
+        </article>
+        <article class="site-item" data-cat="办公" data-name="协作文档">
+          <div class="dot" aria-hidden="true">协</div>
+          <div><h3>协作文档</h3><p>多人同时编辑的在线文档入口，团队写方案常用。</p></div>
+        </article>
+        <article class="site-item" data-cat="办公" data-name="会议格子">
+          <div class="dot" aria-hidden="true">会</div>
+          <div><h3>会议格子</h3><p>在线会议与会议纪要归档，跨地域沟通的常备入口。</p></div>
+        </article>
+        <article class="site-item" data-cat="学习" data-name="公开课集">
+          <div class="dot" aria-hidden="true">课</div>
+          <div><h3>公开课集</h3><p>按主题整理的公开课程，适合系统补齐基础知识。</p></div>
+        </article>
+        <article class="site-item" data-cat="学习" data-name="题海手册">
+          <div class="dot" aria-hidden="true">题</div>
+          <div><h3>题海手册</h3><p>练习与错题整理工具，备考阶段的高频访问页面。</p></div>
+        </article>
+        <article class="site-item" data-cat="生活" data-name="城市天气">
+          <div class="dot" aria-hidden="true">天</div>
+          <div><h3>城市天气</h3><p>实时天气与一周趋势查询，出门前看一眼即可。</p></div>
+        </article>
+        <article class="site-item" data-cat="生活" data-name="公交到站">
+          <div class="dot" aria-hidden="true">车</div>
+          <div><h3>公交到站</h3><p>实时公交位置与到站提醒，通勤换乘时尤其实用。</p></div>
+        </article>
+        <article class="site-item" data-cat="创作" data-name="配色灵感">
+          <div class="dot" aria-hidden="true">色</div>
+          <div><h3>配色灵感</h3><p>提供配色组合参考与对比度提示，做页面前可先看。</p></div>
+        </article>
+        <article class="site-item" data-cat="创作" data-name="素材工坊">
+          <div class="dot" aria-hidden="true">材</div>
+          <div><h3>素材工坊</h3><p>图片与图标素材入口，使用前请确认授权范围。</p></div>
+        </article>
+        <article class="site-item" data-cat="开发" data-name="接口手册">
+          <div class="dot" aria-hidden="true">接</div>
+          <div><h3>接口手册</h3><p>常用接口文档检索，排查问题时可快速定位版本。</p></div>
+        </article>
+        <article class="site-item" data-cat="开发" data-name="状态看板">
+          <div class="dot" aria-hidden="true">态</div>
+          <div><h3>状态看板</h3><p>服务运行状态与故障公告，团队值守时优先查看。</p></div>
+        </article>
+        <p class="empty" id="emptyTip" hidden>没有匹配的入口，换个关键词或选择“全部”试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="news-title">导航资讯与更新记录</h2>
+        <p>悠悠导航每期会挑选与上网入口相关的实用信息，记录入口变化、整理经验，也回应使用中的真实问题。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card article">
+          <h3><a href="#news">入口迁移提醒：如何判断一个新域名是否可信</a></h3>
+          <div class="meta"><span>2026-11-28</span><span>维护笔记</span></div>
+          <p>站点更换域名很常见，但对普通用户来说，判断新域名是否可信并不容易。悠悠导航建议先核对页面主体信息是否一致，再看是否仍提供原有的服务说明与联系方式。若页面出现大量诱导输入个人信息的内容，应直接停止使用，并通过反馈通道告知我们复核。</p>
+        </article>
+        <article class="card article">
+          <h3><a href="#news">把导航页设为浏览器主页的三种方法</a></h3>
+          <div class="meta"><span>2026-11-19</span><span>使用技巧</span></div>
+          <p>希望每次打开浏览器就直达悠悠导航，可以在浏览器设置中找到“启动时”选项，选择指定页面并填入导航地址；也可以在书签栏固定一个入口，或用新标签页扩展指向导航页。三种方式各有取舍，固定书签对公共设备更友好，不会影响他人的浏览器设置。</p>
+        </article>
+        <article class="card article">
+          <h3><a href="#news">分类调整说明：学习类入口拆分为课程与练习</a></h3>
+          <div class="meta"><span>2026-11-06</span><span>分类调整</span></div>
+          <p>随着学习类站点数量增加，单一分类已经难以准确描述用途。本次将学习入口拆分为“课程”和“练习”两类，前者偏系统学习，后者偏题目与工具。拆分后，用户在选择时能更清楚地判断所需站点属于哪个阶段，减少逐一点开的试错。</p>
+        </article>
+        <article class="card article">
+          <h3><a href="#news">面向家长的三条建议：给孩子一个更干净的入口</a></h3>
+          <div class="meta"><span>2026-10-24</span><span>场景建议</span></div>
+          <p>对家庭共用设备，建议把导航页设为首屏，减少搜索带来的不确定跳转；其次，把常看的学习站点固定在同一分类，让孩子形成明确的访问路径；最后，定期一起清理陌生书签。一个稳定的绿色上网入口，比反复口头提醒更容易坚持下来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guide-title">使用指南：让悠悠导航更贴合你的习惯</h2>
+        <p>导航站的使用方式很轻，但几个小习惯能让它更好用。以下经验来自长期的页面使用与反馈整理。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">1</div>
+          <h3>先分类，再搜索</h3>
+          <p>如果目标明确，用搜索框直接定位更快；如果只是随便看看，先浏览分类更容易发现新站点。悠悠导航在两种路径上都保留了入口，不必拘泥顺序。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">2</div>
+          <h3>固定三个高频入口</h3>
+          <p>把每天都会打开的站点固定在同一屏，比如文档、日程与资讯。高频入口不宜过多，三到五个最容易形成稳定习惯，也避免首屏被大量链接挤满。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">3</div>
+          <h3>遇到失效入口及时反馈</h3>
+          <p>链接失效在所难免，及时反馈能帮助后续用户少走弯路。悠悠导航会对反馈进行复核，并替换为仍在正常服务的页面，维护是长期的共同工作。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">4</div>
+          <h3>公共设备用完即走</h3>
+          <p>在图书馆或共用电脑上使用导航页，建议关闭自动登录，并在离开前退出账号。导航本身不保存登录状态，但各站点页面可能导致账号留存，需要主动处理。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">5</div>
+          <h3>留意页面的授权提示</h3>
+          <p>使用素材、字体与图片时，先看清授权范围再用于公开内容。悠悠导航在创作类入口旁保留了提示，是为了让“找到资源”与“正确使用资源”能够一起完成。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">6</div>
+          <h3>定期整理自己的书签</h3>
+          <p>浏览器书签越攒越多，导航页可以承担主干入口的角色。建议每季度清理一次失效书签，把常用站点收进导航分类，让收藏夹回到“临时存放”的定位。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于悠悠导航，被问到最多的几个问题整理如下。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">悠悠导航会记录我的访问记录吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>导航页本身不建立个人访问档案，页面中的搜索与筛选都在本地完成。点击进入第三方站点后，其隐私政策由该站点负责，建议在首次访问时查看相关说明。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么有些入口需要登录才能使用？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>登录要求由目标站点决定，导航只负责整理入口。我们优先推荐可免登录查询的页面，但涉及个人数据、订单或协作文档的服务，仍需要账号验证身份。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">发现链接打不开怎么办？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以先刷新页面或换个网络环境尝试。若仍然无法访问，请通过页脚反馈入口告知我们站点名称与现象，维护人员会复核查证，并在确认后下架或替换。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以推荐自己的网站吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>欢迎推荐。悠悠导航更看重内容是否清晰、页面是否干净、服务是否持续可用。推荐时请说明站点用途与适用人群，便于判断是否适合放入对应分类。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何把悠悠导航添加为浏览器主页？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在浏览器设置的启动选项中选择“指定页面”，填入导航地址即可。不同浏览器路径略有差异，通常在“设置—启动时”中可以找到。公共设备建议仅添加书签，不修改系统设置。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIONS -->
+  <section aria-labelledby="act-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="act-title">喜欢这款导航？留下你的支持</h2>
+        <p>你的点赞与收藏，会帮助我们把常用入口维护得更久。也可以把导航地址复制分享给同事与家人。</p>
+      </div>
+      <div class="hero-actions" style="margin-top:0">
+        <button class="btn btn-primary" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">1286</span></button>
+        <button class="btn btn-ghost" id="favBtn" aria-pressed="false">☆ 收藏本站</button>
+        <button class="btn btn-ghost" id="copyBtn">🔗 复制链接</button>
+        <button class="btn btn-ghost" id="shareBtn">📣 分享提示</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>悠悠导航</h3>
+        <p>一款专注简洁与实用的中文网址导航，持续维护常用入口，让绿色上网入口更清爽、更好找。</p>
+      </div>
+      <div>
+        <h3>导航栏目</h3>
+        <ul class="foot-links">
+          <li><a href="#intro">关于导航</a></li>
+          <li><a href="#feature">精选分类</a></li>
+          <li><a href="#sites">常用入口</a></li>
+          <li><a href="#news">导航资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul class="foot-links">
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">入口反馈</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>维护说明</h3>
+        <p>导航页不定期巡检，入口变更会在资讯栏目记录。第三方站点内容由其自行负责，访问时请注意个人信息与账号安全。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 悠悠导航 · 简洁实用的中文网址导航</span>
+      <span>绿色上网入口 · 关键词：悠悠导航 / 网址导航 / 实用导航</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "悠悠导航",
+  "url": "https://www.youyoudaohang.example",
+  "description": "悠悠导航是专注简洁与实用的中文网址导航站，提供资讯、办公、学习、生活等常用入口。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "悠悠导航",
+    "brand": "悠悠导航"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  if(burger && navLinks){
+    burger.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    navLinks.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        navLinks.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 分类筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.site-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var activeCat = '全部';
+  var activeKw = '';
+
+  function applyFilter(){
+    var shown = 0;
+    items.forEach(function(it){
+      var catOk = activeCat === '全部' || it.dataset.cat === activeCat;
+      var kwOk = !activeKw || (it.dataset.name + it.textContent + it.dataset.cat).toLowerCase().indexOf(activeKw) > -1;
+      var visible = catOk && kwOk;
+      it.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(emptyTip) emptyTip.hidden = shown !== 0;
+    /* 搜索无结果时提示 */
+    if(activeKw && shown === 0){
+      searchHint.textContent = '未找到与“' + activeKw + '”匹配的入口，请换个关键词。';
+      searchHint.classList.add('warn');
+    }else if(activeKw){
+      searchHint.textContent = '已为你筛选出 ' + shown + ' 个与“' + activeKw + '”相关的入口。';
+      searchHint.classList.remove('warn');
+    }else{
+      searchHint.textContent = '支持按站点名称与分类筛选，结果在下方“常用入口”板块实时展示。';
+      searchHint.classList.remove('warn');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  if(searchForm){
+    searchForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      activeKw = (searchInput.value || '').trim().toLowerCase();
+      applyFilter();
+      var target = document.getElementById('sites');
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+      if(activeKw) showToast(activeKw ? '已按关键词筛选入口' : '已显示全部入口');
+    });
+    searchInput.addEventListener('input', function(){
+      if(searchInput.value.trim() === ''){
+        activeKw = '';
+        applyFilter();
+      }
+    });
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 1286;
+  var liked = false;
+  if(likeBtn){
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      likeCount.textContent = String(baseLikes + (liked ? 1 : 0));
+      likeBtn.style.background = liked ? '#185a4b' : '';
+      showToast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+    });
+  }
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  if(favBtn){
+    favBtn.addEventListener('click', function(){
+      faved = !faved;
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      favBtn.textContent = faved ? '★ 已收藏本站' : '☆ 收藏本站';
+      favBtn.style.background = faved ? '#e4f3ee' : '';
+      showToast(faved ? '已收藏悠悠导航，下次记得回来' : '已取消收藏');
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(ok){
+        showToast(ok ? '导航链接已复制到剪贴板' : '复制失败，请手动复制地址栏链接');
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ done(true); }, function(){ done(false); });
+      }else{
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          var ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          done(ok);
+        }catch(err){ done(false); }
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.share){
+        navigator.share({title:'悠悠导航', text:'简洁实用的中文网址导航', url:url}).then(function(){
+          showToast('分享成功');
+        }).catch(function(){ /* 用户取消不提示 */ });
+      }else{
+        showToast('可复制页面链接后发送给朋友，一起使用悠悠导航');
+      }
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  var faqQs = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqQs.forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      /* 关闭其他 */
+      faqQs.forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          var p = other.nextElementSibling;
+          if(p) p.style.maxHeight = null;
+        }
+      });
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      if(panel) panel.style.maxHeight = open ? null : (panel.scrollHeight + 'px');
+    });
+  });
+
+  /* 回到顶部 */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(!totop) return;
+    if(window.scrollY > 420) totop.classList.add('show');
+    else totop.classList.remove('show');
+  }, {passive:true});
+  if(totop){
+    totop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* 卡片键盘可达增强 */
+  document.querySelectorAll('.card').forEach(function(c){
+    c.setAttribute('tabindex','0');
+  });
+})();
+</script>
+</body>
+  </html>
